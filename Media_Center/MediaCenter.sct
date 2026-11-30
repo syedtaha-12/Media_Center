@@ -1,0 +1,16 @@
+; Memory layout for the Media Center (from the USBAudio example's DMA.sct).
+; The USB DMA needs its descriptors and buffers in the USB RAM at 0x20080000.
+
+LR_IROM1 0x00000000 0x00080000  {    ; load region: 512 KB flash
+  ER_IROM1 0x00000000 0x00080000  {
+   *.o (RESET, +First)
+   *(InRoot$$Sections)
+   .ANY (+RO)
+  }
+  RW_IRAM1 0x10000000 0x00008000  {  ; 32 KB main RAM: variables + stack
+   .ANY (+RW +ZI)
+  }
+  RW_USBRAM 0x20080000 0x00004000  { ; 16 KB USB RAM: USB DMA only
+   usbhw.o (USB_RAM)
+  }
+}

@@ -1,0 +1,25 @@
+# Keil build output
+Media_Center/Flash/
+Media_Center/LaptopTest/
+Media_Center/Objects/
+Media_Center/Listings/
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.htm
+*.lnp
+*.map
+*.lst
+*.dep
+*.sct.bak
+*.build_log.htm
+build*.log
+
+# Keil per-user files
+*.uvguix.*
+*.uvgui.*
+*.uvopt
+*.bak
+*.bak?

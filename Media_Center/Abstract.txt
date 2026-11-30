@@ -1,0 +1,11 @@
+Media Center for the Keil MCB1700 (NXP LPC1768, ARM Cortex-M3)
+
+Main menu on the LCD with three features:
+  1. Photo Gallery - RGB565 images stored in flash
+  2. MP3 Player    - the board acts as a USB speaker for the PC
+  3. Snake         - game with three levels
+
+Build targets:
+  LPC1768 Flash - full program with the real images; flash this to the board
+  Laptop Test   - placeholder images so it links under the 32 KB limit of
+                  the free Keil version; for compile checks only, do not flash
