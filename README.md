@@ -1,7 +1,7 @@
 # Media Center on the Keil MCB1700 (LPC1768)
 
 A media center for the Keil MCB1700 board (NXP LPC1768, ARM Cortex-M3), written in embedded C with Keil µVision.
-Final project for COE718 Embedded Systems Design at Toronto Metropolitan University (Fall 2026).
+
 
 ![Main menu running on the MCB1700](docs/board_menu.jpg)
 
